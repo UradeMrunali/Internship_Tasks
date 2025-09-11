@@ -99,6 +99,7 @@ public class ProductsDAO {
                 products.add(product);
             }
 
+
         } catch (SQLException e) {
             e.printStackTrace();
         }

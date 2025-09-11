@@ -63,5 +63,6 @@ public class OrderItems {
                 ", productId=" + productId +
                 ", quantity=" + quantity +
                 '}';
+
     }
 }
