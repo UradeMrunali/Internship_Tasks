@@ -112,7 +112,6 @@ public class CustomersDAO {
         } catch (Exception e) {
             e.printStackTrace();
         }
-
         return customers;
     }
 }

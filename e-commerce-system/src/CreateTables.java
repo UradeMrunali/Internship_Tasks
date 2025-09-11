@@ -21,7 +21,6 @@ public class CreateTables {
             );
             """;
 
-
         String createOrders = """
             CREATE TABLE IF NOT EXISTS orders (
                 id SERIAL PRIMARY KEY,

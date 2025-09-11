@@ -56,7 +56,6 @@ public class ReportsDAO {
         }
     }
 
-
     // 3. Monthly revenue (sum of all orders by month)
     public void getMonthlyRevenue() {
         String sql = """
