@@ -15,6 +15,7 @@ public class Products {
         this.stock = stock;
     }
 
+
     public Products(int id, String name, BigDecimal price, int stock) {
         this.id = id;
         this.name = name;

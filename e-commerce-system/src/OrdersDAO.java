@@ -110,6 +110,7 @@ public class OrdersDAO {
         }
     }
 
+
     // Get order details with product list + total price
     public void getOrderDetails(int orderId) {
         String sql = """
